@@ -1,1 +1,15 @@
-/training  /personal-training.html  301
+# Extensionless URL redirects
+/index.html             /                       301
+/memberships.html       /memberships            301
+/amenities.html         /amenities              301
+/classes.html           /classes                301
+/personal-training.html /personal-training      301
+/faq.html               /faq                    301
+/contact.html           /contact                301
+/get-the-app.html       /get-the-app            301
+/24hour-gym.html        /24hour-gym             301
+/find-your-fit.html     /find-your-fit          301
+
+# Slug aliases
+/training               /personal-training      301
+/membership             /memberships            301

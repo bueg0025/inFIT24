@@ -2,6 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <link rel="icon" type="image/x-icon" href="/favicon_io/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon_io/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon_io/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon_io/apple-touch-icon.png" />
+  <link rel="manifest" href="/favicon_io/site.webmanifest" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>inFIT24 | 24/7 Gym in Albertville, MN — No Contracts</title>
   <meta name="description" content="Albertville's best-rated 24/7 gym. No contracts, no excuses. Infrared sauna included, group classes, personal training, and 365-day access. Starting at $60/mo." />
@@ -16,7 +21,7 @@
   <!-- Open Graph -->
   <meta property="og:title" content="inFIT24 | 24/7 Gym in Albertville, MN" />
   <meta property="og:description" content="Albertville's premier 24/7 gym. No contracts, no excuses. Infrared sauna included. Starting at $60/mo." />
-  <meta property="og:image" content="https://images.squarespace-cdn.com/content/v1/68eaa1ed701e7102ad9f2729/95c079f0-dc3a-4cfd-b3cd-2d84f17d4ef5/IMG_5089+2.png" />
+  <meta property="og:image" content="https://infit.org/images/gym-interior-1920.webp" />
   <meta property="og:url" content="https://infit.org/" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
@@ -26,7 +31,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="inFIT24 | 24/7 Gym in Albertville, MN" />
   <meta name="twitter:description" content="Albertville's premier 24/7 gym. No contracts. Infrared sauna included. Starting at $60/mo." />
-  <meta name="twitter:image" content="https://images.squarespace-cdn.com/content/v1/68eaa1ed701e7102ad9f2729/95c079f0-dc3a-4cfd-b3cd-2d84f17d4ef5/IMG_5089+2.png" />
+  <meta name="twitter:image" content="https://infit.org/images/gym-interior-1920.webp" />
 
   <!-- HealthClub + LocalBusiness Schema -->
   <script type="application/ld+json">
@@ -37,7 +42,7 @@
     "alternateName": "inFIT 24",
     "url": "https://infit.org",
     "logo": "https://infit.org/images/logo-black.svg",
-    "image": "https://images.squarespace-cdn.com/content/v1/68eaa1ed701e7102ad9f2729/95c079f0-dc3a-4cfd-b3cd-2d84f17d4ef5/IMG_5089+2.png",
+    "image": "https://infit.org/images/gym-interior-1920.webp",
     "description": "inFIT24 is a 24/7 gym in Albertville, MN offering month-to-month memberships with no contracts. Amenities include infrared sauna, group fitness classes, personal training, cardio and strength equipment, and functional training space.",
     "address": {
       "@type": "PostalAddress",
@@ -79,7 +84,7 @@
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.9",
-      "reviewCount": "54",
+      "reviewCount": "55",
       "bestRating": "5",
       "worstRating": "1"
     },
@@ -136,7 +141,7 @@
           "name": "Ultimate Membership",
           "price": "204.00",
           "priceCurrency": "USD",
-          "description": "24/7 access, unlimited sauna, unlimited classes, and unlimited personal training."
+          "description": "24/7 access, unlimited sauna, unlimited group classes, and unlimited group training sessions. Personal training is a separate add-on."
         }
       ]
     },
@@ -223,11 +228,55 @@
   }
   </script>
 
+  <!-- Organization + WebSite schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://infit.org/#organization",
+        "name": "inFIT24",
+        "url": "https://infit.org",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://infit.org/images/logo-black.svg"
+        },
+        "telephone": "+17634244435",
+        "email": "info@infit.org",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "6589 Laketowne Place NE",
+          "addressLocality": "Albertville",
+          "addressRegion": "MN",
+          "postalCode": "55301",
+          "addressCountry": "US"
+        },
+        "sameAs": [
+          "https://www.facebook.com/inFIT24",
+          "https://www.instagram.com/infit24gym"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://infit.org/#website",
+        "url": "https://infit.org",
+        "name": "inFIT24",
+        "publisher": {"@id": "https://infit.org/#organization"},
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://infit.org/?s={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    ]
+  }
+  </script>
+
   <!-- Fonts & resource hints -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preconnect" href="https://images.squarespace-cdn.com" crossorigin />
-  <link rel="preload" as="image" href="https://images.squarespace-cdn.com/content/v1/68eaa1ed701e7102ad9f2729/95c079f0-dc3a-4cfd-b3cd-2d84f17d4ef5/IMG_5089+2.png" />
+  <link rel="preload" as="image" href="images/gym-interior-1920.webp" type="image/webp" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
@@ -257,7 +306,7 @@
 
     <!-- HERO -->
     <section class="hero">
-      <div class="hero-bg" style="background-image: url('https://images.squarespace-cdn.com/content/v1/68eaa1ed701e7102ad9f2729/95c079f0-dc3a-4cfd-b3cd-2d84f17d4ef5/IMG_5089+2.png');"></div>
+      <div class="hero-bg" style="background-image: url('images/gym-interior-1920.webp');"></div>
       <div class="container">
         <div class="hero-content">
           <p class="hero-eyebrow">Albertville, MN — Open 24/7/365</p>
@@ -267,6 +316,7 @@
           <div class="hero-actions">
             <a href="memberships.html" class="btn btn-primary">View Memberships</a>
             <a href="get-the-app.html" class="btn btn-outline">Get the App</a>
+            <a href="https://maps.google.com/?q=6589+Laketowne+Place+NE+Albertville+MN+55301" target="_blank" rel="noopener" class="btn btn-outline" style="font-size:0.85rem;">Get Directions</a>
           </div>
         </div>
       </div>
@@ -290,7 +340,7 @@
           </div>
           <div class="stat-item">
             <div class="number">4.9★</div>
-            <div class="label">Google Rating (54 Reviews)</div>
+            <div class="label">Google Rating (55 Reviews)</div>
           </div>
         </div>
       </div>
@@ -301,12 +351,10 @@
       <div class="container">
         <div class="split">
           <div class="split-img">
-            <img
-              src="https://images.squarespace-cdn.com/content/v1/68eaa1ed701e7102ad9f2729/9ce8a3c9-8cbd-41a6-afa0-84810cae9e3d/IMG_5011+2.png"
-              alt="inFIT24 gym floor with equipment"
-              loading="lazy"
-              width="580" height="435"
-            />
+            <picture>
+  <source srcset="images/sauna-1200.webp 2x, images/sauna-600.webp 1x" type="image/webp" />
+  <img src="images/sauna-600.webp" alt="inFIT24 gym floor with equipment" loading="lazy" width="580" height="435" />
+</picture>
           </div>
           <div class="split-text">
             <span class="section-eyebrow">24/7 Gym Access</span>
@@ -379,12 +427,10 @@
       <div class="container">
         <div class="split reverse">
           <div class="split-img">
-            <img
-              src="https://images.squarespace-cdn.com/content/v1/68eaa1ed701e7102ad9f2729/22a0c3cd-ef7d-43af-8e5e-d72f907ee92b/IMG_5106+2.png"
-              alt="Infrared sauna at inFIT24"
-              loading="lazy"
-              width="580" height="435"
-            />
+            <picture>
+  <source srcset="images/personal-training-1200.webp 2x, images/personal-training-600.webp 1x" type="image/webp" />
+  <img src="images/personal-training-600.webp" alt="Infrared sauna at inFIT24" loading="lazy" width="580" height="435" />
+</picture>
           </div>
           <div class="split-text">
             <span class="section-eyebrow">Infrared Sauna</span>
@@ -402,12 +448,10 @@
       <div class="container">
         <div class="split">
           <div class="split-img">
-            <img
-              src="https://images.squarespace-cdn.com/content/v1/68eaa1ed701e7102ad9f2729/77e3f5a1-8c4f-4d3d-9ef3-3b1509540aa6/Class.jpg"
-              alt="Group fitness class at inFIT24"
-              loading="lazy"
-              width="580" height="435"
-            />
+            <picture>
+  <source srcset="images/class-1024.webp 2x, images/class-512.webp 1x" type="image/webp" />
+  <img src="images/class-512.webp" alt="Group fitness class at inFIT24" loading="lazy" width="580" height="435" />
+</picture>
           </div>
           <div class="split-text">
             <span class="section-eyebrow">Group Classes</span>
@@ -425,12 +469,10 @@
       <div class="container">
         <div class="split reverse">
           <div class="split-img">
-            <img
-              src="https://images.squarespace-cdn.com/content/v1/68eaa1ed701e7102ad9f2729/7fa0b1c8-a2ad-4073-858d-b8e804d5fb7b/DSC_6864.jpg"
-              alt="Personal training session at inFIT24"
-              loading="lazy"
-              width="580" height="435"
-            />
+            <picture>
+  <source srcset="images/equipment-1024.webp 2x, images/equipment-512.webp 1x" type="image/webp" />
+  <img src="images/equipment-512.webp" alt="Personal training session at inFIT24" loading="lazy" width="580" height="435" />
+</picture>
           </div>
           <div class="split-text">
             <span class="section-eyebrow">Personal Training</span>
@@ -484,23 +526,23 @@
           <h2>Download Our App</h2>
           <p>Everything you need to join, book classes, unlock the door, and manage your membership — right on your phone.</p>
         </div>
-        <div style="display:grid; grid-template-columns: repeat(4, 1fr); gap: 0; border: 1px solid var(--gray-mid); overflow: hidden; margin-bottom: 48px;">
-          <div style="text-align:center; padding: 32px 24px; border-right: 1px solid var(--gray-mid);">
+        <div class="app-steps">
+          <div class="app-step">
             <div style="font-family:'Oswald',sans-serif; font-size:2.5rem; font-weight:700; color:var(--red); line-height:1;">1</div>
             <h4 style="margin: 12px 0 8px;">Download the App</h4>
             <p style="color:var(--gray-dark); font-size:0.875rem; max-width:none;">Search "inFIT24" in the App Store or Google Play</p>
           </div>
-          <div style="text-align:center; padding: 32px 24px; border-right: 1px solid var(--gray-mid);">
+          <div class="app-step">
             <div style="font-family:'Oswald',sans-serif; font-size:2.5rem; font-weight:700; color:var(--red); line-height:1;">2</div>
             <h4 style="margin: 12px 0 8px;">Create Your Account</h4>
             <p style="color:var(--gray-dark); font-size:0.875rem; max-width:none;">Tap "Join Gym" to sign up and create your member profile</p>
           </div>
-          <div style="text-align:center; padding: 32px 24px; border-right: 1px solid var(--gray-mid);">
+          <div class="app-step">
             <div style="font-family:'Oswald',sans-serif; font-size:2.5rem; font-weight:700; color:var(--red); line-height:1;">3</div>
             <h4 style="margin: 12px 0 8px;">Choose Your Plan</h4>
             <p style="color:var(--gray-dark); font-size:0.875rem; max-width:none;">Sign up for a trial or membership — add classes, group training, or sauna</p>
           </div>
-          <div style="text-align:center; padding: 32px 24px;">
+          <div class="app-step">
             <div style="font-family:'Oswald',sans-serif; font-size:2.5rem; font-weight:700; color:var(--red); line-height:1;">4</div>
             <h4 style="margin: 12px 0 8px;">Check In & Train</h4>
             <p style="color:var(--gray-dark); font-size:0.875rem; max-width:none;">Use the app to check in, unlock the door, and have a great workout</p>
@@ -557,8 +599,8 @@
         <div class="footer-col">
           <h4>Contact</h4>
           <address>
-            6589 Laketowne Place NE<br>
-            Albertville, MN 55301<br><br>
+            <a href="https://maps.google.com/?q=6589+Laketowne+Place+NE+Albertville+MN+55301" target="_blank" rel="noopener" aria-label="Get directions to inFIT24">6589 Laketowne Place NE<br>
+            Albertville, MN 55301</a><br><br>
             <a href="tel:+17634244435">763-424-4435</a><br>
             <a href="mailto:info@infit.org">info@infit.org</a>
           </address>
