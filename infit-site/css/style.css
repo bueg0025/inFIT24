@@ -4,8 +4,6 @@
    Fonts: Oswald (headings) + Inter (body)
    ============================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
-
 /* === RESET & BASE === */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -156,11 +154,19 @@ section.tight { padding: 48px 0; }
 .nav-toggle {
   display: none;
   flex-direction: column;
+  justify-content: center;
+  align-items: center;
   gap: 5px;
   cursor: pointer;
   background: none;
   border: none;
-  padding: 4px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 10px;
+}
+.nav-toggle:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
 }
 .nav-toggle span {
   display: block;
@@ -180,17 +186,34 @@ section.tight { padding: 48px 0; }
   .nav-links {
     display: none;
     flex-direction: column;
-    align-items: flex-start;
+    align-items: stretch;
     gap: 0;
     position: absolute;
     top: var(--nav-h);
     left: 0; right: 0;
     background: var(--black);
-    padding: 16px 24px 24px;
+    padding: 8px 24px 24px;
+    z-index: 999;
   }
   .nav-links.open { display: flex; }
-  .nav-links a { padding: 12px 0; font-size: 1.1rem; border-bottom: 1px solid #222; width: 100%; }
-  .nav-links .nav-cta { margin-top: 12px; width: 100%; text-align: center; padding: 14px; border-bottom: none; }
+  .nav-links a {
+    padding: 14px 0;
+    font-size: 1.1rem;
+    border-bottom: 1px solid #222;
+    width: 100%;
+    display: block;
+    min-height: 44px;
+    line-height: 1.2;
+  }
+  .nav-links .nav-cta {
+    margin-top: 16px;
+    width: 100%;
+    text-align: center;
+    padding: 14px;
+    border-bottom: none;
+    display: block;
+    min-height: 44px;
+  }
 }
 
 /* Page offset for fixed nav */
@@ -316,6 +339,12 @@ section.tight { padding: 48px 0; }
   padding: 36px 28px;
   position: relative;
   transition: border-color 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.membership-card ul {
+  flex: 1;
 }
 
 .membership-card:hover { border-color: var(--red); }
@@ -325,6 +354,26 @@ section.tight { padding: 48px 0; }
   background: var(--black);
   color: var(--white);
 }
+
+.membership-card.best-value {
+  border-color: #b8860b;
+  background: var(--black);
+  color: var(--white);
+}
+
+.membership-card.best-value .badge {
+  background: #b8860b;
+}
+
+.membership-card.best-value .tier {
+  color: #d4a017;
+}
+
+.membership-card.best-value .price { color: var(--white); }
+.membership-card.best-value .price span { color: var(--gray-mid); }
+.membership-card.best-value .divider { border-color: #333; }
+.membership-card.best-value ul li { color: rgba(255,255,255,0.75); }
+.membership-card.best-value ul li::before { background: #d4a017; }
 
 .membership-card .badge {
   position: absolute;
@@ -574,6 +623,46 @@ section.tight { padding: 48px 0; }
   background: var(--red);
 }
 
+/* === CITY PAGE SPLIT === */
+.city-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+@media (max-width: 768px) {
+  .city-split { grid-template-columns: 1fr; gap: 40px; }
+}
+
+/* === APP STEPS === */
+.app-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  border: 1px solid var(--gray-mid);
+  overflow: hidden;
+  margin-bottom: 48px;
+}
+.app-step {
+  text-align: center;
+  padding: 32px 24px;
+  border-right: 1px solid var(--gray-mid);
+}
+.app-step:last-child { border-right: none; }
+@media (max-width: 768px) {
+  .app-steps {
+    grid-template-columns: 1fr 1fr;
+  }
+  .app-step:nth-child(2) { border-right: none; }
+  .app-step:nth-child(1),
+  .app-step:nth-child(2) { border-bottom: 1px solid var(--gray-mid); }
+}
+@media (max-width: 480px) {
+  .app-steps { grid-template-columns: 1fr; }
+  .app-step { border-right: none; border-bottom: 1px solid var(--gray-mid); }
+  .app-step:last-child { border-bottom: none; }
+}
+
 /* === SCHEDULE EMBED === */
 .schedule-embed {
   width: 100%;
@@ -617,7 +706,7 @@ section.tight { padding: 48px 0; }
 }
 
 .footer-col ul { display: flex; flex-direction: column; gap: 10px; }
-.footer-col ul li a { font-size: 0.9rem; transition: color 0.2s; }
+.footer-col ul li a { font-size: 0.9rem; transition: color 0.2s; display: inline-block; min-height: 44px; line-height: 44px; }
 .footer-col ul li a:hover { color: var(--white); }
 
 .footer-col address { font-style: normal; font-size: 0.9rem; line-height: 1.8; }
